@@ -1,0 +1,16 @@
+{
+  "name": "lab5-task1",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "pixi.js": "^8.16.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.19"
+  }
+}

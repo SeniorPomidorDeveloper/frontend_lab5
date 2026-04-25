@@ -1,0 +1,19 @@
+[project]
+name = 'advanced-vue-lab5-postgres-api'
+version = '1.0.0'
+description = 'FastAPI backend with PostgreSQL for Advanced Vue lab 5'
+readme = 'README.md'
+requires-python = '>=3.10'
+dependencies = [
+  'fastapi>=0.116.0,<1.0.0',
+  'uvicorn[standard]>=0.35.0,<1.0.0',
+  'sqlalchemy>=2.0.0,<3.0.0',
+  'psycopg[binary]>=3.2.0,<4.0.0',
+]
+
+[build-system]
+requires = ['hatchling>=1.27.0']
+build-backend = 'hatchling.build'
+
+[tool.uv]
+package = false

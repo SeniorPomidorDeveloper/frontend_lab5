@@ -1,0 +1,20 @@
+{
+  "name": "lab5-task8",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:local": "vite --mode local_mode",
+    "dev:dev": "vite --mode dev",
+    "dev:prod": "vite --mode prod",
+    "build:local": "vite build --mode local_mode",
+    "build:dev": "vite build --mode dev",
+    "build:prod": "vite build --mode prod"
+  },
+  "devDependencies": {
+    "vite": "^5.4.19"
+  },
+  "dependencies": {
+    "postman": "^0.2.0"
+  }
+}
